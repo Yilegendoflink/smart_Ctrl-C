@@ -1,0 +1,145 @@
+/* 
+ * GUI Theme according to UI_design.md
+ * Variable reference (simulated through QSS rules) 
+ * Light Mode (default)
+ */
+
+QMainWindow, QWidget#CentralWidget {
+    background-color: #FFFFFF; /* Using Background */
+}
+
+/* Typography Base */
+QLabel {
+    font-family: "Inter", "Segoe UI", sans-serif;
+    color: #111827; /* Text-primary */
+    font-size: 16px; /* Body */
+}
+
+QLabel[text_color="secondary"] {
+    color: #4B5563; /* Text-secondary */
+    font-size: 14px;
+}
+
+/* Headings */
+QLabel[heading="h1"] {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+QLabel[heading="h2"] {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+QLabel[heading="h3"] {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* Card */
+QFrame#Card {
+    background-color: #F9FAFB; /* Surface */
+    border: 1px solid #E5E7EB; /* Border */
+    border-radius: 8px; /* Radius large */
+}
+
+/* Input Fields */
+QLineEdit {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E7EB;
+    border-radius: 6px; /* Radius default */
+    padding: 8px 12px;
+    color: #111827;
+    font-size: 16px;
+    selection-background-color: #165DFF; /* Primary */
+}
+
+QLineEdit:focus {
+    border: 1px solid #165DFF; /* Focus outline */
+}
+
+QLineEdit::placeholder {
+    color: #9CA3AF; /* Text-tertiary */
+}
+
+/* Buttons */
+QPushButton {
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-weight: 500;
+    font-size: 16px;
+    border: none;
+    background-color: transparent; /* Default bg */
+}
+
+QPushButton#PrimaryButton {
+    background-color: #165DFF;
+    color: #FFFFFF;
+}
+
+QPushButton#PrimaryButton:hover {
+    background-color: #3B82F6; /* Slightly lighten */
+}
+
+QPushButton#PrimaryButton:pressed {
+    background-color: #1144CC; /* Slightly darken / scale handled implicitly or via custom event */
+    padding-top: 9px; /* Simulate scale/press down */
+    padding-bottom: 7px;
+}
+
+QPushButton:disabled {
+    background-color: rgba(22, 93, 255, 0.5); /* Disabled opacity 0.5 */
+}
+
+/* List Widget */
+QListWidget {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E7EB;
+    border-radius: 6px;
+    padding: 6px;
+    outline: none;
+}
+
+QListWidget::item {
+    padding: 8px 12px;
+    margin-bottom: 4px;
+    border-radius: 4px;
+    background-color: #F9FAFB;
+    color: #111827;
+    border: 1px solid transparent;
+}
+
+QListWidget::item:hover {
+    background-color: #E5E7EB;
+}
+
+QListWidget::item:selected {
+    background-color: #EFF6FF;
+    border: 1px solid #3B82F6;
+    color: #1D4ED8;
+}
+
+/* CheckBox */
+QCheckBox {
+    font-family: "Inter", "Segoe UI", sans-serif;
+    color: #111827;
+    font-size: 16px;
+    spacing: 8px;
+}
+
+QCheckBox::indicator {
+    width: 18px;
+    height: 18px;
+    border-radius: 4px;
+    border: 1px solid #E5E7EB;
+    background-color: #FFFFFF;
+}
+
+QCheckBox::indicator:hover {
+    border: 1px solid #165DFF;
+}
+
+QCheckBox::indicator:checked {
+    background-color: #165DFF;
+    border: 1px solid #165DFF;
+}

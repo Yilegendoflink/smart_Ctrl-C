@@ -1,0 +1,21 @@
+﻿# Python environment
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.class
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+
+# User configuration data (Important to ignore so API keys are not leaked)
+config.json
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
